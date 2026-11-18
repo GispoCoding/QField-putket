@@ -4,10 +4,6 @@ copyright: 'Tekijä: <a href="mailto:info@gispo.fi">Gispo Suomi Oy</a>'
 
 nav:
   - '<img src="img/markkeri.png"/> Koti': index.md
-  - 0. Ylläpitäjän ohje:
-      - Yleiskuva: 0_yllapitajan_ohje.md
-      - QGIS-projektin valmistelu: projektin_valmistelu_qgississa_ja_vienti_qfieldiin.md
-      - Lomakemääritykset: lomakemaaritykset.md
   - 1. QFieldin käyttöönotto: 1_qfieldin_kayttoonotto.md
   - 2. Kenttätyöskentely: 2_kenttatyoskentely.md
   - 3. Muutosloki: 3_muutosloki.md
@@ -57,6 +53,9 @@ plugins:
   - exclude:
       glob:
         - 'Käyttöönottodokumentti.md'
+        - '0_yllapitajan_ohje.md'
+        - 'projektin_valmistelu_qgississa_ja_vienti_qfieldiin.md'
+        - 'lomakemaaritykset.md'
 
 extra_css:
   - stylesheets/extra.css

@@ -1,10 +1,12 @@
-Nämä sivut sisältävät ohjeita Helsingin pohjavesiputkimittaukseen
+Nämä sivut sisältävät ohjeita Helsingin pohjavesiputkimittaukseen.
 
-## Tiedotteet
+## Versiohistoria
 
-**12.11.2026**: Sivusto siirretty MkDocsista Zensicaliin ja ohjeiden rakennetta selkeytetty.
+**3.12.2026**: Päivitetty latauslinkki uusimpaan projektitiedostoon.
 
-**2.11.2026**: Ensimmäinen versio sivustosta julkaistu
+**12.11.2026**: Sivusto siirretty MkDocs-sivustopohjasta Zensicaliin. Ohjeiden rakennetta selkeytetty.
+
+**2.11.2026**: Ensimmäinen versio sivustosta ja ohjeista julkaistu-
 
 
 

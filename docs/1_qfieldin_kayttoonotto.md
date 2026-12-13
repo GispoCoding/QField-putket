@@ -36,4 +36,7 @@ Lataa [projektitiedosto](https://drive.google.com/file/d/1jTAmuUppkSAj6mhct9BAt9
 2. Napsauta oikean alakulman <img src="img/image8.png" width="30" alt="QFieldin muokkaustilan kytkeminen päälle"> painiketta ja valitse **Tuo projekti hakemistosta**.
 3. Etsi juuri ladattu tiedosto. Se löytyy yleensä Lataukset- tai Downloads-kansiosta. Valitse **Käytä tätä kansiota**. Salli QFieldille pääsy kansioon.
 4. Jos QField löytää vanhan version, valitse **Tuonti ja päällekirjoitus**.
-5. Valitse Projektit-kohdasta projektitiedosto **Hki-pohjavesi_projektitiedosto_v3**.
+5. Valitse Projektit-kohdasta projektitiedosto **HKi-pohjavesi_projektitiedosto_v12_2026-12-13**.
+
+!!! note "Huomio"
+    Jos laitteellasi on vanhempi projektiversio, tuo uusi versio ja avaa se. Vanhassa versiossa mittausten järjestysnumerot ja syy-koodit eivät vastaa tietokantaa.

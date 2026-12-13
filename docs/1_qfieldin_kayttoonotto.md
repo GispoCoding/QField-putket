@@ -30,7 +30,7 @@ Vaatimukset voivat muuttua sovellusversioiden päivittyessä. Tarkista ajantasai
 
 # **1. Projektin avaaminen QFieldiin**
 
-Lataa [projektitiedosto](https://drive.google.com/file/d/1jTAmuUppkSAj6mhct9BAt9uUDKzx9e2J/view?usp=drive_link) puhelimeesi. Tiedosto latautuu suoraan linkistä.
+Lataa [projektitiedosto](https://drive.google.com/file/d/1wWmX4quAHh_mL9zCLLu9YuQy5ttvGE0w/view?usp=drive_link) puhelimeesi. Tiedosto latautuu suoraan linkistä.
 
 1. Avaa QField ja valitse **Avaa paikallinen tiedosto**.
 2. Napsauta oikean alakulman <img src="img/image8.png" width="30" alt="QFieldin muokkaustilan kytkeminen päälle"> painiketta ja valitse **Tuo projekti hakemistosta**.

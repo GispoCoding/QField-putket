@@ -2,6 +2,20 @@
 
 Tälle sivulle kerätään tärkeimmät tiedot projektin ja dokumentaation uusista ominaisuuksista. 
 
+**17.12.2026**: Projektiversio v15
+
+- Putkikortti tilaajan kommenttien mukaiseksi: koordinaatit yhdellä desimaalilla, yläosan rakenne, putkiaine ja suodatinmalli näytetään tallennettuna tekstinä, ja palaute- ja tila-rivit on poistettu.
+
+**17.12.2026**: Projektiversio v14
+
+- Kartalla oranssi neliö korostaa putket, joille on tallennettu tasomittaus viimeisen kahden viikon aikana.
+- Mittaa-välilehden edellinen taso ja muutos sekä poikkeamavaroitus käyttävät putken uusinta tietokantaan tallennettua mittausta.
+
+**17.12.2026**: Projektiversio v13
+
+- Putkikortissa näkyy uusi tieto **Ei pilkkilistaan** (Kyllä/Ei).
+- Putken tyyppi (pohjavesi, orsivesi tai muu), kaivo, lopetettu ja automaattimittaus luetaan tilaajan vahvistamien sääntöjen mukaan.
+
 **13.12.2026**: Projektiversio v12
 
 - Lopetetut putket on piilotettu oletuksena. Kaikki putket saa näkyviin valitsemalla tasopaneelista näkymän **Kaikki pisteet**.

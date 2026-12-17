@@ -36,6 +36,7 @@ Pohjavesiputket näytetään kartalla kolmella symbolilla. Symbolien selitteet n
 | Aktiivinen käsin mitattava putki | Putki, joka mitataan käsin. |
 | Automaattimittaus | Putkessa on automaattinen mittalaite (loggeri). |
 | Lopetettu putki | Putkea ei enää mitata. |
+| Mitattu viimeisen 2 viikon aikana | Oranssi neliö putken symbolin alla: putkelle on tallennettu tasomittaus viimeisen 14 vuorokauden aikana. |
 
 Kartta avautuu **Aktiiviset pisteet** -näkymään, jossa lopetetut putket on piilotettu. Saat kaikki putket näkyviin näin:
 
@@ -44,6 +45,8 @@ Kartta avautuu **Aktiiviset pisteet** -näkymään, jossa lopetetut putket on pi
 3.  Palaa oletusnäkymään valitsemalla **Aktiiviset pisteet**.
 
 Putkien tunnukset näkyvät kartalla, kun lähennät mittakaavaan 1:2 500 tai lähemmäs.
+
+Oranssi neliö näyttää, mitkä putket on jo mitattu viimeisen kahden viikon aikana. Uusi mittaus näkyy korostuksena, kun se on synkronoitu tietokantaan ja projektin tiedot on päivitetty laitteelle. Käynti, jossa tasoa ei tallenneta (esimerkiksi este), ei korosta putkea.
 
 ### 2.3.2 Pisteen haku
 
@@ -84,12 +87,12 @@ Kun napautat putkea kartalla ja avaat sen lomakkeen, näet kolme välilehteä.
 Putkikortissa ovat putken perustiedot:
 
 - **Yläreuna:** putken tunnus, projekti, alue ja lisätieto sekä merkintä, jos putki on lopetettu.
-- **Piste ja sijainti:** putken tyyppi (pohjavesi, orsivesi tai muu), kaivo, nimi, alue, lisätieto, tila ja koordinaatit.
+- **Piste ja sijainti:** putken tyyppi (pohjavesi, orsivesi tai muu), kaivo, nimi, alue, lisätieto ja koordinaatit.
 - **Tasot ja mitat:** mittaustaso ja mittauskohta, maanpinta, suodattimen alapää, yläosan rakenne, putkiaine, halkaisija, suodatinmalli ja suodattimen pituus sekä mitattu ylin ja alin taso.
-- **Lisätietoja ja ylläpito:** lopetettu, automaattimittaus, lukko, mittaustiheys, palaute, laskunumero ja lukon omistaja.
+- **Lisätietoja ja ylläpito:** lopetettu, automaattimittaus, lukko, ei pilkkilistaan, mittaustiheys, laskunumero ja lukon omistaja.
 - **Asennus ja arkistotiedot:** asennuspäivä, asentaja, ensimmäinen ja viimeisin mittaus, putkikortin tallentaja ja tallennuspäivämäärä.
 
-Kentät, joissa ei ole tietoa, voivat puuttua kortista. Numerot näytetään kahdella desimaalilla.
+Kentät, joissa ei ole tietoa, voivat puuttua kortista. Numerot näytetään kahdella desimaalilla ja koordinaatit yhdellä. Yläosan rakenne, putkiaine, halkaisija ja suodatinmalli näytetään sellaisina kuin ne on tallennettu.
 
 Mittauskohta kertoo, mistä putken mittaustaso on mitattu:
 

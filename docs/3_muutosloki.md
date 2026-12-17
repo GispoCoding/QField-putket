@@ -2,6 +2,12 @@
 
 Tälle sivulle kerätään tärkeimmät tiedot projektin ja dokumentaation uusista ominaisuuksista. 
 
+**17.12.2026**: Projektiversio HKI_QField_1812
+
+- Kuvaajassa ja mittauslistassa näkyy putken koko mittaushistoria, ei vain vuoden 2025 alusta.
+- Mittauslistan järjestysnumerossa on neljä numeroa (#0001), jotta lista pysyy oikeassa järjestyksessä myös yli 999 mittauksen putkilla.
+- Vanhan mittauksen taso ei enää tyhjene, jos mittausta tallennetaan uudelleen ilman syvyyttä.
+
 **17.12.2026**: Projektiversio v15
 
 - Putkikortti tilaajan kommenttien mukaiseksi: koordinaatit yhdellä desimaalilla, yläosan rakenne, putkiaine ja suodatinmalli näytetään tallennettuna tekstinä, ja palaute- ja tila-rivit on poistettu.

@@ -69,7 +69,7 @@ Kun napautat putkea kartalla ja avaat sen lomakkeen, näet kolme välilehteä.
 - Kortin oikean yläkulman pyöreällä nuolipainikkeella päivität tiedot.
 - Alla on putken mittauslista. Siinä näkyy 10 mittausta, uusin ensin.
 - Listan rivillä näkyy järjestysnumero, mittauspäivä ja taso. Jos tasoa ei ole, rivillä näkyy syy, esimerkiksi *este*.
-- Vanhin mittaus on #001 ja uusin saa suurimman numeron.
+- Vanhin mittaus on #0001 ja uusin saa suurimman numeron.
 - Kellonaika näkyy, jos mittaukselle on tallennettu aika. Vanhoissa mittauksissa on vain päivämäärä.
 
 **Diagrammi**
@@ -80,7 +80,7 @@ Kun napautat putkea kartalla ja avaat sen lomakkeen, näet kolme välilehteä.
 - Painikkeilla **−** ja **+** muutat kuvaajan kokoa.
 
 !!! note "Huomio"
-    Kuvaajassa ja mittauslistassa näkyvät tällä hetkellä mittaukset vuoden 2025 alusta alkaen.
+    Kuvaajassa ja mittauslistassa näkyy putken koko mittaushistoria. Jos putkella on pitkä historia, kuvaajan avautuminen voi kestää hetken.
 
 **Putkikortti**
 

@@ -36,7 +36,7 @@ Pohjavesiputket näytetään kartalla kolmella symbolilla. Symbolien selitteet n
 | Aktiivinen käsin mitattava putki | Putki, joka mitataan käsin. |
 | Automaattimittaus | Putkessa on automaattinen mittalaite (loggeri). |
 | Lopetettu putki | Putkea ei enää mitata. |
-| Mitattu viimeisen 2 viikon aikana | Oranssi neliö putken symbolin alla: putkelle on tallennettu tasomittaus viimeisen 14 vuorokauden aikana. |
+| Mitattu viimeisen 2 viikon aikana | Sininen ympyrä: putkelle on tallennettu mittaus viimeisen 14 vuorokauden aikana. Myös mittaus, jonka syy on esimerkiksi *este*, korostaa putken. |
 
 Kartta avautuu **Aktiiviset pisteet** -näkymään, jossa lopetetut putket on piilotettu. Saat kaikki putket näkyviin näin:
 
@@ -46,7 +46,7 @@ Kartta avautuu **Aktiiviset pisteet** -näkymään, jossa lopetetut putket on pi
 
 Putkien tunnukset näkyvät kartalla, kun lähennät mittakaavaan 1:2 500 tai lähemmäs.
 
-Oranssi neliö näyttää, mitkä putket on jo mitattu viimeisen kahden viikon aikana. Uusi mittaus näkyy korostuksena, kun se on synkronoitu tietokantaan ja projektin tiedot on päivitetty laitteelle. Käynti, jossa tasoa ei tallenneta (esimerkiksi este), ei korosta putkea.
+Sininen ympyrä näyttää, mitkä putket on jo käyty mittaamassa viimeisen kahden viikon aikana. Tietokanta merkitsee putken mitatuksi heti, kun mittaus on tallennettu. Kartan korostus ei kuitenkaan päivity QFieldissä samalla hetkellä, koska QField lukee putkien tiedot palvelimelta projektia avattaessa. **Uusi korostus näkyy, kun suljet projektin ja avaat sen uudelleen.** Mittauslista ja Mittaa-välilehden tiedot päivittyvät heti.
 
 ### 2.3.2 Pisteen haku
 
@@ -64,11 +64,11 @@ Kun napautat putkea kartalla ja avaat sen lomakkeen, näet kolme välilehteä.
 
 **Mittaa**
 
-- Yläreunan sininen kortti näyttää putken tunnuksen, edellisen mittauksen päivän sekä merkinnät lopetetusta putkesta, automaattimittauksesta ja lukosta.
-- Kortin alla näkyvät edellinen taso ja muutos edelliseen mittaukseen.
+- Yläreunan sininen kortti näyttää putken tunnuksen sekä merkinnät lopetetusta putkesta, automaattimittauksesta ja lukosta.
+- Kortin alla näkyvät viimeisin mittaus (taso etumerkin kanssa ilman yksikköä, esimerkiksi *+19.68*) ja muutos edelliseen mittaukseen metreinä, esimerkiksi *-0.12 m*.
 - Kortin oikean yläkulman pyöreällä nuolipainikkeella päivität tiedot.
 - Alla on putken mittauslista. Siinä näkyy 10 mittausta, uusin ensin.
-- Listan rivillä näkyy järjestysnumero, mittauspäivä ja taso. Jos tasoa ei ole, rivillä näkyy syy, esimerkiksi *este*.
+- Listan rivillä näkyy järjestysnumero, mittauspäivä ja taso etumerkin kanssa (esim. *+19.68*). Jos tasoa ei ole, rivillä näkyy syy, esimerkiksi *este*.
 - Vanhin mittaus on #0001 ja uusin saa suurimman numeron.
 - Kellonaika näkyy, jos mittaukselle on tallennettu aika. Vanhoissa mittauksissa on vain päivämäärä.
 
@@ -86,11 +86,11 @@ Kun napautat putkea kartalla ja avaat sen lomakkeen, näet kolme välilehteä.
 
 Putkikortissa ovat putken perustiedot:
 
-- **Yläreuna:** putken tunnus, projekti, alue ja lisätieto sekä merkintä, jos putki on lopetettu.
+- **Yläreuna:** putken tunnus ja lisätieto sekä merkintä, jos putki on lopetettu.
 - **Piste ja sijainti:** putken tyyppi (pohjavesi, orsivesi tai muu), kaivo, nimi, alue, lisätieto ja koordinaatit.
-- **Tasot ja mitat:** mittaustaso ja mittauskohta, maanpinta, suodattimen alapää, yläosan rakenne, putkiaine, halkaisija, suodatinmalli ja suodattimen pituus sekä mitattu ylin ja alin taso.
-- **Lisätietoja ja ylläpito:** lopetettu, automaattimittaus, lukko, ei pilkkilistaan, mittaustiheys, laskunumero ja lukon omistaja.
-- **Asennus ja arkistotiedot:** asennuspäivä, asentaja, ensimmäinen ja viimeisin mittaus, putkikortin tallentaja ja tallennuspäivämäärä.
+- **Tasot ja mitat** (ilman m-yksikköä): mittaustaso ja mittauskohta (*Ei tietoa*, jos mittauskohtaa ei ole tallennettu), maanpinta, suodattimen alapää, yläosan rakenne, putkiaine, halkaisija, suodatinmalli ja suodattimen pituus sekä mitattu ylin ja alin taso.
+- **Lisätietoja ja ylläpito:** lopetettu, automaattimittaus, ei pilkkilistaan, mittaustiheys ja lukon omistaja (tyhjä, jos omistajaa ei tiedetä).
+- **Asennus ja arkistotiedot:** asennuspäivä, asentaja, ensimmäinen ja viimeisin mittaus, ja putkikortin tallentaja.
 
 Kentät, joissa ei ole tietoa, voivat puuttua kortista. Numerot näytetään kahdella desimaalilla ja koordinaatit yhdellä. Yläosan rakenne, putkiaine, halkaisija ja suodatinmalli näytetään sellaisina kuin ne on tallennettu.
 
@@ -121,9 +121,9 @@ Mittauskohta kertoo, mistä putken mittaustaso on mitattu:
     | Syy | Oletuksena *ok*. Valitse tarvittaessa *este*, *kuiva*, *jäässä*, *ylivuoto* tai *tukossa*. |
     | Mittauskohta | Tulee putken tiedoista (PP, SP tai MP). Kenttää ei voi muuttaa. |
     | Syvyys (m) | Kirjoita mitattu syvyys mittauskohdasta vedenpintaan. |
-    | Taso (m) | Lasketaan automaattisesti: putken mittaustaso miinus syvyys. Kun syy on *este*, *jäässä* tai *tukossa*, taso jää tyhjäksi. |
+    | Taso (m) | Lasketaan automaattisesti: putken mittaustaso miinus syvyys. Jos syvyyttä ei anneta, taso jää tyhjäksi. Kun syy on *este*, *jäässä* tai *tukossa*, taso jää aina tyhjäksi. |
     | Kommentti | Vapaa lisätieto. Pakollinen, kun syy on *este*. |
-    | Tallentaja | Kirjoita nimikirjaimesi, 2–6 kirjainta (esim. *sMKO*). Lomake muistaa ne seuraavaan mittaukseen. |
+    | Tallentaja | Kirjoita nimikirjaimesi, 2–6 merkkiä (esim. *sMKO*). Lomake hyväksyy vain nimikirjaimia: kirjaimet ja piste, ei numeroita eikä välilyöntejä. Lomake muistaa ne seuraavaan mittaukseen. |
     | Viimeisin muokkaus, Tallennusajankohta | Täyttyvät automaattisesti. |
 
 6.  Tarkista lomakkeen ilmoitukset ennen tallennusta:
@@ -135,7 +135,7 @@ Mittauskohta kertoo, mistä putken mittaustaso on mitattu:
 
 7.  Vahvista ja tallenna mittaus napsauttamalla <img src="img/image14.png" alt="check mark" width="30"/>.
 
-8.  Päivitä Mittaa-välilehden sininen kortti nuolipainikkeella tai avaa putken lomake uudelleen. Edellinen taso ja muutos päivittyvät vasta tämän jälkeen.
+8.  Päivitä Mittaa-välilehden sininen kortti nuolipainikkeella tai avaa putken lomake uudelleen. Viimeisin mittaus ja muutos päivittyvät vasta tämän jälkeen. Kartan korostus päivittyy, kun avaat projektin uudelleen.
 
 ### 2.3.5 Mittauksen muokkaaminen
 

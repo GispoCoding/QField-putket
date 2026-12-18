@@ -2,6 +2,18 @@
 
 Tälle sivulle kerätään tärkeimmät tiedot projektin ja dokumentaation uusista ominaisuuksista. 
 
+**18.12.2026**: Projektiversio HKI_QField_1812 (päivitys)
+
+- Taso jää tyhjäksi, jos syvyyttä ei anneta, ja aina, kun syy on este, jäässä tai tukossa.
+- Kartan korostus *Mitattu viimeisen 2 viikon aikana* näkyy myös, kun mittauksen syy on esimerkiksi este. Korostus päivittyy, kun projekti avataan uudelleen.
+- Tasot näytetään ilman m-yksikköä ja etumerkin kanssa (esim. +19.68) Mittaa-välilehdellä, mittauslistassa, kuvaajassa ja putkikortin tasoissa.
+- Mittaa-välilehden yläreunasta on poistettu viimeisimmän mittauksen päivä. Tasoruudun otsikko on *Viimeisin mittaus*, ja muutos edelliseen näytetään metreinä (esim. 0.00 m).
+- Lisätieto näkyy vain putkikortissa. Putkikortista on poistettu projekti, alue (yläreunasta), laskunumero, lukko-laatikko ja tallennuspäivämäärä.
+- Jos mittauskohtaa ei tiedetä, näytetään *Ei tietoa*.
+- Korjattu virhe, jossa putken uusin mittaus näytti ilmoituksen *Pisteelle on tallennettu uudempi mittaus* eikä sitä voinut muokata.
+- Korjattu virhe, jossa putkikortin Lopetettu- ja Automaatti-laatikoissa luki kaikilla putkilla *Kyllä*.
+- Putkikortti sekä Mittaa- ja Diagrammi-välilehdet lukevat tiedot uudelleen, jos putki vaihtuu lomakkeen ollessa auki.
+
 **17.12.2026**: Projektiversio HKI_QField_1812
 
 - Kuvaajassa ja mittauslistassa näkyy putken koko mittaushistoria, ei vain vuoden 2025 alusta.
